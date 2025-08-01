@@ -1,0 +1,15 @@
+@use 'base/variables' as v;
+@use 'sass:color';
+@use 'base/mixins' as m;
+
+.menu-redes {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 4rem 0;
+
+  @include m.menu-social(v.$blanco, 3rem); // mixin con reglas anidadas, va al final
+      @include m.tablet {
+        justify-content: flex-end;
+    }
+}
